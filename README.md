@@ -1,19 +1,19 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
-    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;Learning+AI+Agent+%C2%B7+Computer+Vision;Building+small%2C+useful+tools" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;Learning+AI+Agent+%C2%B7+Computer+Vision;Building+small%2C+useful+tools" />
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;Learning+AI+Agent+%C2%B7+Computer+Vision;Building+small%2C+useful+tools" />
   </picture>
 </p>
 
 <p align="center">
   <a href="mailto:3160414947@qq.com"><img src="https://img.shields.io/badge/Email-3160414947%40qq.com-1e293b?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/orafeng?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20Agent%20%C2%B7%20CV%20%C2%B7%20Full--Stack-0ea5e9?style=flat-square" alt="Focus" /></a>
+  <a href="https://github.com/orafeng?tab=repositories"><img src="https://img.shields.io/badge/Learning-AI%20Agent%20%C2%B7%20Computer%20Vision-0ea5e9?style=flat-square" alt="Learning" /></a>
 </p>
 
 <p align="center">
-  软件工程在读，专注于 <strong>AI Agent</strong>、<strong>计算机视觉</strong> 与 <strong>全栈工具开发</strong>。<br />
-  偏好本地优先、克制好用的软件，持续探索模型能力与工程体验的结合。
+  软件工程在读，正在学习 <strong>AI Agent</strong>、<strong>计算机视觉</strong> 和桌面/网页应用开发。<br />
+  喜欢一边学一边动手做些小项目，慢慢积累。
 </p>
 
 ---

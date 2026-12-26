@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-light.svg" />
-    <img alt="orafeng banner" src="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
+    <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=115&lines=Hi+there%2C+I%27m+orafeng+%F0%9F%91%8B;AI+Agent+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Building+quiet%2C+local-first+tools" />
   </picture>
 </p>
 

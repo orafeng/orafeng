@@ -16,6 +16,10 @@
   喜欢一边学一边动手做些小项目，慢慢积累。
 </p>
 
+<p align="center">
+  <em>「道阻且长 行则将至」</em>
+</p>
+
 ---
 
 ### Selected Projects

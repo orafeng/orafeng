@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <a href="http://feng.xx.kg/"><img src="https://img.shields.io/badge/Website-feng.xx.kg-2563eb?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
   <a href="mailto:3160414947@qq.com"><img src="https://img.shields.io/badge/Email-3160414947%40qq.com-1e293b?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/orafeng?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20Agent%20%C2%B7%20CV%20%C2%B7%20Full--Stack-0ea5e9?style=flat-square" alt="Focus" /></a>
 </p>

@@ -34,8 +34,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=dark&perline=12" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=light&perline=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Celectron%2Creact%2Cvite%2Ctailwind%2Cnodejs%2Cfastapi%2Cgit%2Clinux%2Cvscode&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpy%2Cjs%2Celectron%2Creact%2Cvite%2Ctailwind%2Cnodejs%2Cfastapi%2Cgit%2Clinux%2Cvscode&theme=light&perline=12" />
     <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=dark&perline=12" />
   </picture>
 </p>
@@ -43,14 +43,17 @@
 ### At a Glance
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=f8fafc&title_color=2563eb&icon_color=0ea5e9&text_color=334155&include_all_commits=true" /><img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" width="48%" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=cbd5e1&langs_count=6" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=f8fafc&title_color=2563eb&text_color=334155&langs_count=6" /><img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=cbd5e1&langs_count=6" width="48%" /></picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=orafeng&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=38bdf8&currStreakLabel=58a6ff&sideLabels=cbd5e1&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=8b949e" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=orafeng&hide_border=true&background=f8fafc&stroke=cbd5e1&ring=2563eb&fire=0ea5e9&currStreakLabel=2563eb&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
+    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=orafeng&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=38bdf8&currStreakLabel=58a6ff&sideLabels=cbd5e1&currStreakNum=f1f5f9&sideNums=f1f5f9&dates=8b949e" />
+  </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/orafeng/orafeng@output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/orafeng/orafeng@output/github-snake.svg" />
+    <img alt="contribution snake" src="https://cdn.jsdelivr.net/gh/orafeng/orafeng@output/github-snake.svg" width="100%" />
   </picture>
 </p>

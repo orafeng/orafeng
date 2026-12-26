@@ -1,13 +1,25 @@
-### Hi, I'm feng 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-light.svg" />
+    <img alt="orafeng banner" src="https://raw.githubusercontent.com/orafeng/orafeng/main/assets/banner-dark.svg" width="100%" />
+  </picture>
+</p>
 
-软件工程在读，专注于 **AI Agent**、**计算机视觉** 与 **全栈工具开发**。  
-偏好本地优先、克制好用的软件，持续探索模型能力与工程体验的结合。
+<p align="center">
+  <a href="http://feng.xx.kg/"><img src="https://img.shields.io/badge/Website-feng.xx.kg-2563eb?style=flat-square&logo=safari&logoColor=white" alt="Website" /></a>
+  <a href="mailto:3160414947@qq.com"><img src="https://img.shields.io/badge/Email-3160414947%40qq.com-1e293b?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/orafeng?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20Agent%20%C2%B7%20CV%20%C2%B7%20Full--Stack-0ea5e9?style=flat-square" alt="Focus" /></a>
+</p>
 
-[Website](http://feng.xx.kg/) · [Email](mailto:3160414947@qq.com)
+<p align="center">
+  软件工程在读，专注于 <strong>AI Agent</strong>、<strong>计算机视觉</strong> 与 <strong>全栈工具开发</strong>。<br />
+  偏好本地优先、克制好用的软件，持续探索模型能力与工程体验的结合。
+</p>
 
 ---
 
-#### Selected Projects
+### Selected Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
@@ -15,17 +27,27 @@
 | **[Kivo](https://github.com/orafeng/aicomp-theme-ai-opensource)** | 面向高校学生的本地多智能体 AI 工作台，覆盖论文草稿、科研绘图与原生 PPTX 导出 | `Electron` `React` `TypeScript` |
 | **[VisionCraft Studio](https://github.com/orafeng/VisionCraft-studio)** | GPU 优先的交互式视觉编辑工作台与本地网页演示（检测、分割、修复，GroundingDINO + SAM） | `Python` `FastAPI` `Gradio` `React` |
 
-#### Stack
+### Tech Stack
 
-**Languages** · `TypeScript` `Python` `JavaScript` `C` `HTML/CSS`  
-**Frameworks & Tools** · `Electron` `React` `Vite` `Tailwind CSS` `Node.js` `FastAPI` `Git` `Linux`
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=dark&perline=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=light&perline=12" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,py,js,electron,react,vite,tailwind,nodejs,fastapi,git,linux,vscode&theme=dark&perline=12" />
+  </picture>
+</p>
 
----
+### At a Glance
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=f8fafc&title_color=2563eb&icon_color=0ea5e9&text_color=334155&include_all_commits=true" /><img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=orafeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=38bdf8&text_color=cbd5e1&include_all_commits=true" width="48%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=cbd5e1&langs_count=6" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=f8fafc&title_color=2563eb&text_color=334155&langs_count=6" /><img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=orafeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=cbd5e1&langs_count=6" width="48%" /></picture>
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/orafeng/orafeng/output/github-snake.svg" width="100%" />
   </picture>
 </p>
